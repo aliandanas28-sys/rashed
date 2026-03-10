@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بروس | الحزم</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <h1>BRUCE<br><span>بروس</span></h1>
+            </div>
+        </div>
+        
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="facilities.html">المرافق</a></li>
+                <li><a href="packages.html" class="active">الحزم</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <p>هونج كونج</p>
+            <p>24/7</p>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <section class="page-header" style="background: linear-gradient(145deg, #B24A6D, #8B3B54);">
+            <h1>الباقات والأسعار</h1>
+            <p>اختر الحزمة المناسبة لكلبك</p>
+        </section>
+
+        <section class="packages-page">
+            <div class="packages-grid">
+                <div class="package-card" onclick="openPackageModal('daily')">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1596492784531-6e6eb5ea9993?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="حزمة أساسية">
+                    </div>
+                    <div class="package-header basic">
+                        <h3>حزمة اليوم الواحد</h3>
+                        <div class="package-price">$20 <span>/ يوم</span></div>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li>جلسة لعب واحدة</li>
+                            <li>وجبتان أساسيتان</li>
+                            <li>منطقة لعب مشتركة</li>
+                        </ul>
+                        <button class="btn btn-outline btn-full book-package" data-package="daily" onclick="event.stopPropagation()">احجز الآن</button>
+                    </div>
+                </div>
+
+                <div class="package-card featured" onclick="openPackageModal('premium')">
+                    <div class="package-badge">الأكثر طلباً</div>
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1517423568366-8b83523034fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="حزمة ذهبية">
+                    </div>
+                    <div class="package-header premium">
+                        <h3>الحزمة الذهبية</h3>
+                        <div class="package-price">$35 <span>/ يوم</span></div>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li>3 جلسات لعب يومية</li>
+                            <li>3 وجبات + سناك</li>
+                            <li>غرفة خاصة مع تكييف</li>
+                            <li>حلاقة أسبوعية</li>
+                        </ul>
+                        <button class="btn btn-primary btn-full book-package" data-package="premium" onclick="event.stopPropagation()">احجز الآن</button>
+                    </div>
+                </div>
+
+                <div class="package-card" onclick="openPackageModal('vip')">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1534351450181-ea9f78427fe8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="حزمة ملكية">
+                    </div>
+                    <div class="package-header vip">
+                        <h3>الحزمة الملكية VIP</h3>
+                        <div class="package-price">$50 <span>/ يوم</span></div>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li>5 جلسات لعب خاصة</li>
+                            <li>قائمة طعام مخصصة</li>
+                            <li>جناح فاخر + كاميرا</li>
+                            <li>سبا وحلاقة يومية</li>
+                            <li>نقل VIP مجاني</li>
+                        </ul>
+                        <button class="btn btn-outline btn-full book-package" data-package="vip" onclick="event.stopPropagation()">احجز الآن</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonials-section">
+                <h2 class="section-title">آراء عملائنا</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-image">
+                            <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="كلب سعيد">
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"ماكس استمتع كثيراً في فندق بروس، الخدمة رائعة والاهتمام ممتاز!"</p>
+                            <h4>- سارة وماكس</h4>
+                            <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-image">
+                            <img src="https://images.unsplash.com/photo-1598133894008-61f7fdb8cc3a?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="كلب سعيد">
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"لونا تحب السبا والعناية، أشكر فريق بروس على حسن الضيافة"</p>
+                            <h4>- نور ولونا</h4>
+                            <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="packageModal" class="modal">
+                <div class="modal-content">
+                    <span class="close-modal" onclick="closePackageModal()">&times;</span>
+                    <div id="packageModalContent"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

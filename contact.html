@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بروس | اتصل بنا</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <h1>BRUCE<br><span>بروس</span></h1>
+            </div>
+        </div>
+        
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="facilities.html">المرافق</a></li>
+                <li><a href="packages.html">الحزم</a></li>
+                <li><a href="contact.html" class="active">اتصل بنا</a></li>
+            </ul>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <p>هونج كونج</p>
+            <p>24/7</p>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <section class="page-header" style="background: linear-gradient(145deg, #8B3B54, #5C2A3A);">
+            <h1>تواصل معنا</h1>
+            <p>نحن هنا للإجابة على استفساراتكم</p>
+        </section>
+
+        <section class="contact-page">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>معلومات التواصل</h2>
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="info-icon">📞</div>
+                            <div>
+                                <h4>الهاتف</h4>
+                                <p>+852 8765 4321</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">📧</div>
+                            <div>
+                                <h4>البريد الإلكتروني</h4>
+                                <p>info@bruce-hotel.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div>
+                                <h4>العنوان</h4>
+                                <p>هونج كونج</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">⏰</div>
+                            <div>
+                                <h4>ساعات العمل</h4>
+                                <p>24 ساعة</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">💬</div>
+                            <div>
+                                <h4>واتساب</h4>
+                                <p>+852 1234 5678</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="map-placeholder">
+                        <img src="https://images.unsplash.com/photo-1524666041070-9d87656c25bb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="خريطة هونج كونج">
+                        <div class="map-overlay">
+                            <span>📍 هونج كونج - منطقة الفندق</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <h2>نموذج حجز</h2>
+                    <form id="bookingForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="ownerName">الاسم الكامل</label>
+                            <input type="text" id="ownerName" placeholder="أدخل اسمك الكامل" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" placeholder="example@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">رقم الهاتف</label>
+                            <input type="tel" id="phone" placeholder="+852 1234 5678" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dogName">اسم كلبك</label>
+                            <input type="text" id="dogName" placeholder="مثلاً: لونا" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dogBreed">سلالة الكلب</label>
+                            <input type="text" id="dogBreed" placeholder="مثلاً: لابرادور">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="checkin">تاريخ الدخول</label>
+                                <input type="date" id="checkin" required>
+                            </div>
+                            <div class="form-group half">
+                                <label for="checkout">تاريخ الخروج</label>
+                                <input type="date" id="checkout" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="packageSelect">اختر الحزمة</label>
+                            <select id="packageSelect" required>
+                                <option value="">-- اختر الحزمة المناسبة --</option>
+                                <option value="daily">🌸 حزمة اليوم الواحد - $20/يوم</option>
+                                <option value="premium">💝 الحزمة الذهبية - $35/يوم</option>
+                                <option value="vip">👑 الحزمة الملكية - $50/يوم</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="specialRequests">طلبات خاصة (اختياري)</label>
+                            <textarea id="specialRequests" rows="3" placeholder="أخبرنا عن أي احتياجات خاصة لكلبك..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">تأكيد الحجز 💗</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

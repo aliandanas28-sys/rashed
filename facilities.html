@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بروس | المرافق</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <h1>BRUCE<br><span>بروس</span></h1>
+            </div>
+        </div>
+        
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="facilities.html" class="active">المرافق</a></li>
+                <li><a href="packages.html">الحزم</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <p>هونج كونج</p>
+            <p>24/7</p>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <section class="page-header" style="background: linear-gradient(145deg, #D46B8D, #B24A6D);">
+            <h1>مرافقنا</h1>
+            <p>مرافق مصممة خصيصاً لراحة وسعادة كلبك</p>
+        </section>
+
+        <section class="facilities-page">
+            <div class="facilities-grid">
+                <div class="facility-card" onclick="openFacilityModal('spa')">
+                    <span class="facility-tag">الأكثر طلباً</span>
+                    <div class="facility-image">
+                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="سبا كلاب">
+                    </div>
+                    <h3>منتجع سبا فاخر</h3>
+                    <p>جاكوزي، حمام دافئ، تدليك استرخائي</p>
+                    <span class="click-hint">اضغط للتفاصيل</span>
+                </div>
+
+                <div class="facility-card" onclick="openFacilityModal('grooming')">
+                    <div class="facility-image">
+                        <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="حلاقة كلاب">
+                    </div>
+                    <h3>صالون حلاقة احترافي</h3>
+                    <p>قص وتصفيف، حلاقة، تمشيط</p>
+                    <span class="click-hint">اضغط للتفاصيل</span>
+                </div>
+
+                <div class="facility-card" onclick="openFacilityModal('rooms')">
+                    <div class="facility-image">
+                        <img src="https://images.unsplash.com/photo-1586105449897-20b5efeb3233?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="غرفة كلاب">
+                    </div>
+                    <h3>غرف فاخرة مكيفة</h3>
+                    <p>غرف بمساحات مختلفة مع تكييف</p>
+                    <span class="click-hint">اضغط للتفاصيل</span>
+                </div>
+
+                <div class="facility-card" onclick="openFacilityModal('garden')">
+                    <div class="facility-image">
+                        <img src="https://images.unsplash.com/photo-1591946614720-90a587da0a36?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="حديقة كلاب">
+                    </div>
+                    <h3>حديقة خاصة 500م</h3>
+                    <p>مساحة خضراء واسعة للعب</p>
+                    <span class="click-hint">اضغط للتفاصيل</span>
+                </div>
+
+                <div class="facility-card" onclick="openFacilityModal('transport')">
+                    <div class="facility-image">
+                        <img src="https://images.unsplash.com/photo-1548191265-cc70d3d45ba1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="نقل كلاب">
+                    </div>
+                    <h3>خدمة النقل VIP</h3>
+                    <p>سيارات مجهزة لنقل كلبك</p>
+                    <span class="click-hint">اضغط للتفاصيل</span>
+                </div>
+
+                <div class="facility-card" onclick="openFacilityModal('camera')">
+                    <div class="facility-image">
+                        <img src="https://images.unsplash.com/photo-1583511655826-05700d52f4d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="مراقبة كلاب">
+                    </div>
+                    <h3>مراقبة لحظية 24/7</h3>
+                    <p>كاميرات مباشرة لمتابعة كلبك</p>
+                    <span class="click-hint">اضغط للتفاصيل</span>
+                </div>
+
+                <div class="facility-card" onclick="openFacilityModal('vet')">
+                    <div class="facility-image">
+                        <img src="https://images.unsplash.com/photo-1628009368231-3bb7cfcb0def?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="رعاية بيطرية">
+                    </div>
+                    <h3>رعاية بيطرية</h3>
+                    <p>طبيب بيطري مقيم</p>
+                    <span class="click-hint">اضغط للتفاصيل</span>
+                </div>
+
+                <div class="facility-card" onclick="openFacilityModal('games')">
+                    <div class="facility-image">
+                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="ألعاب كلاب">
+                    </div>
+                    <h3>ألعاب وتدريب</h3>
+                    <p>جلسات تدريب وألعاب تفاعلية</p>
+                    <span class="click-hint">اضغط للتفاصيل</span>
+                </div>
+            </div>
+        </section>
+
+        <div id="facilityModal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal" onclick="closeFacilityModal()">&times;</span>
+                <div id="modalContent"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
